@@ -1,0 +1,117 @@
+.newsletter {
+    background-color: #217BF4;
+    /* Blue background */
+    padding: 1.5rem 0;
+    color: var(--white);
+    font-family: 'Public Sans', sans-serif;
+}
+
+.newsletter-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.newsletter-nav {
+    display: flex;
+    gap: 2rem;
+}
+
+.newsletter-nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: opacity 0.3s;
+}
+
+.newsletter-nav a:hover {
+    opacity: 0.8;
+}
+
+.newsletter-right {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.subscribe-text {
+    font-weight: 600;
+    font-size: 1rem;
+    white-space: nowrap;
+}
+
+.newsletter-form {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.newsletter-form input {
+    background-color: #ffffff;
+    /* Explicitly white */
+    border: none;
+    padding: 0.8rem 1.2rem;
+    color: #333;
+    font-size: 0.9rem;
+    outline: none;
+    border-radius: 4px;
+    width: 250px;
+}
+
+.newsletter-form input::placeholder {
+    color: #999;
+}
+
+.btn-subscribe {
+    background-color: #ffffff;
+    /* White background */
+    color: #217BF4;
+    /* Blue text */
+    border: none;
+    padding: 0.8rem 1.5rem;
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: all 0.3s;
+    white-space: nowrap;
+}
+
+.btn-subscribe:hover {
+    background-color: #f0f0f0;
+}
+
+@media (max-width: 992px) {
+    .newsletter-container {
+        flex-direction: column;
+        gap: 1.5rem;
+        text-align: center;
+    }
+
+    .newsletter-nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+    }
+
+    .newsletter-right {
+        flex-direction: column;
+        gap: 1rem;
+        width: 100%;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+        width: 100%;
+        gap: 10px;
+    }
+
+    .newsletter-form input {
+        width: 100%;
+        max-width: 300px;
+    }
+}

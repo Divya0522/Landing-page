@@ -1,0 +1,210 @@
+.testimonials {
+    padding: 6rem 0;
+    background-color: var(--white);
+    position: relative;
+    overflow: visible;
+    /* Allow decorations to extend outside */
+}
+
+/* Section Title */
+.section-title {
+    text-align: center;
+    margin-bottom: 8rem;
+    position: relative;
+    z-index: 2;
+}
+
+
+
+
+.section-title .subtitle {
+    display: block;
+    color: #FF9900;
+    /* Orange */
+    font-weight: 600;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+}
+
+.section-title h2 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #192A68;
+    /* Dark Blue */
+    margin: 0;
+}
+
+
+.decor-left {
+    position: absolute;
+    top: 50px;
+    left: 20px;
+    width: 200px;
+    height: 300px;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.shape-ellipse-8 {
+    position: absolute;
+    left: -10px;
+    top: -170px;
+    width: 180px;
+    opacity: 0.6;
+}
+
+.shape-ellipse-25 {
+    position: absolute;
+    left: 145px;
+    top: -57px;
+    width: 14px;
+}
+
+.shape-ellipse-26 {
+    position: absolute;
+    left: 120px;
+    top: 120px;
+    width: 24px;
+}
+
+.decor-right {
+    position: absolute;
+    top: 50px;
+    right: 20px;
+    width: 250px;
+    height: 300px;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.shape-grid {
+    position: absolute;
+    right: -50px;
+    /* Adjust right to account for rotation width/height swap */
+    top: -50px;
+    width: 250px;
+    opacity: 0.8;
+    z-index: 2;
+    transform: rotate(90deg);
+}
+
+.shape-ellipse-21 {
+    position: absolute;
+    right: 40px;
+    top: 0px;
+    width: 100px;
+    opacity: 0.3;
+    z-index: 1;
+}
+
+.testimonials .container {
+    max-width: 95vw;
+    padding: 0 20px;
+}
+
+.section-title h2 {
+    color: #2673d7;
+    font-weight: 500;
+    font-size: 2.2rem;
+}
+
+.testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+
+    gap: 15px;
+
+    margin-top: 5rem;
+    overflow-x: visible;
+
+    padding-bottom: 0;
+}
+
+.testimonial-card {
+    aspect-ratio: 1 / 1;
+    /* Force square shape */
+    height: auto;
+    /* Let height follow width */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    background-color: var(--white);
+    padding: 2.5rem 1rem 1.5rem;
+    /* Reduced horizontal padding */
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+    position: relative;
+    text-align: left;
+    border: none;
+    margin-top: 30px;
+}
+
+/* .testimonial-card properties moved to previous block for flexbox */
+
+.avatar-wrapper {
+    position: absolute;
+    top: -35px;
+    /* Overlap top edge */
+    left: 50%;
+    /* Center horizontally */
+    transform: translateX(-50%);
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 4px solid var(--white);
+    /* Thicker border */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.avatar-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.testimonial-text {
+    font-size: 0.9rem;
+    color: #666;
+    /* Specific grey */
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+    margin-top: 1rem;
+    /* Space from avatar area */
+}
+
+.client-info h3 {
+    font-size: 1.1rem;
+    color: #217BF4;
+    /* Blue color */
+    margin-bottom: 0.3rem;
+    font-weight: 700;
+}
+
+.client-info p {
+    font-size: 0.85rem;
+    color: #999;
+}
+
+@media (max-width: 1200px) {
+    .testimonial-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2.5rem 1.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .testimonial-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .testimonial-grid {
+        grid-template-columns: 1fr;
+        margin-top: 2rem;
+    }
+}

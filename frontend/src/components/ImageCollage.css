@@ -1,0 +1,130 @@
+.image-collage-section {
+    padding: 6rem 0;
+    background-color: var(--white);
+    position: relative;
+    overflow: hidden;
+}
+
+.collage-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    height: 500px;
+    /* Adjust as needed */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.collage-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr 1fr;
+    gap: 20px;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+}
+
+.collage-item {
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.collage-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.item-left {
+    height: 250px;
+    transform: translateY(20px);
+}
+
+.item-center {
+    height: 350px;
+}
+
+.item-right {
+    height: 250px;
+    transform: translateY(-20px);
+}
+
+/* Decorations */
+.collage-decor-square-blue {
+    position: absolute;
+    top: -20px;
+    right: -20px;
+    width: 60px;
+    height: 60px;
+    border: 8px solid #217BF4;
+    z-index: 3;
+}
+
+.collage-decor-l-orange {
+    position: absolute;
+    bottom: -15px;
+    left: -15px;
+    width: 50px;
+    height: 50px;
+    border-bottom: 8px solid #FFA500;
+    border-left: 8px solid #FFA500;
+    z-index: 3;
+}
+
+.collage-decor-l-blue {
+    position: absolute;
+    top: -15px;
+    right: -15px;
+    width: 40px;
+    height: 40px;
+    border-top: 6px solid #217BF4;
+    border-right: 6px solid #217BF4;
+    z-index: 3;
+}
+
+.bg-circle-faded-1 {
+    position: absolute;
+    left: 10%;
+    top: 20%;
+    width: 150px;
+    height: 150px;
+    background-color: rgba(33, 123, 244, 0.05);
+    border-radius: 50%;
+    z-index: 1;
+}
+
+.bg-circle-faded-2 {
+    position: absolute;
+    right: 15%;
+    bottom: 15%;
+    width: 200px;
+    height: 200px;
+    background-color: rgba(33, 123, 244, 0.05);
+    border-radius: 50%;
+    z-index: 1;
+}
+
+@media (max-width: 992px) {
+    .collage-grid {
+        grid-template-columns: 1fr;
+        height: auto;
+    }
+
+    .collage-container {
+        height: auto;
+    }
+
+    .item-left,
+    .item-center,
+    .item-right {
+        height: 300px;
+        transform: none;
+        width: 100%;
+        max-width: 400px;
+        margin: 0 auto;
+    }
+}
